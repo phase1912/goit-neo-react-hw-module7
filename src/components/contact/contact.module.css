@@ -1,0 +1,49 @@
+.contactItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    width: 250px;
+    gap: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.contactContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contactDetails,
+.contactPhone {
+    display: flex;
+    align-items: center;
+}
+
+.contactIcon,
+.phoneIcon {
+    margin-right: 8px;
+}
+
+.contactName {
+    font-weight: bold;
+}
+
+.phoneNumber {
+    color: #555;
+}
+
+.deleteButton {
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.deleteButton:hover {
+    background-color: #e2e2e2;
+}

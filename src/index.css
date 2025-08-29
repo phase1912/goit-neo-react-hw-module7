@@ -1,0 +1,11 @@
+:root {
+    --muted: #a2acc0;
+}
+
+.loading, .error, .empty {
+    background: #141821;
+    border: 1px dashed #2a2f3b;
+    border-radius: 12px;
+    padding: 18px;
+    color: var(--muted);
+}

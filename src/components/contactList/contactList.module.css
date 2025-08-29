@@ -1,0 +1,7 @@
+.listContainer {
+    display: flex;
+    gap: 5px;
+    flex-direction: row;
+    padding: 0;
+    flex-wrap: wrap;
+}
